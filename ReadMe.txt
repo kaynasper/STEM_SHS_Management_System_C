@@ -1,0 +1,1 @@
+A Simple School Management System, for Junior High School that keeps records of students from Level 1 to Level 3
